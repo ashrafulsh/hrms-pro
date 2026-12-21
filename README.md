@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://hrms.ashraful.uk/">Live demo</a> ·
-  <a href="https://srabon444.github.io/hrms-pro/">Website</a> ·
+  <a href="https://ashrafulsh.github.io/hrms-pro/">Website</a> ·
   <a href="#about">About</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#what-it-covers">What it covers</a> ·
@@ -56,9 +56,9 @@ server at own, team, department or company scope.
 
 | | |
 | --- | --- |
-| [**System design**](https://srabon444.github.io/hrms-pro/) | Architecture, data model, business and functional requirements, tech stack |
-| [**Stress test report**](https://srabon444.github.io/hrms-pro/#stress) | k6 load tests, the bottlenecks found and what fixing them bought |
-| [**User manual**](https://srabon444.github.io/hrms-pro/manual.html) ([PDF](https://srabon444.github.io/hrms-pro/hrms-pro-manual.pdf)) | Setup, then every module for each role |
+| [**System design**](https://ashrafulsh.github.io/hrms-pro/) | Architecture, data model, business and functional requirements, tech stack |
+| [**Stress test report**](https://ashrafulsh.github.io/hrms-pro/#stress) | k6 load tests, the bottlenecks found and what fixing them bought |
+| [**User manual**](https://ashrafulsh.github.io/hrms-pro/manual.html) ([PDF](https://ashrafulsh.github.io/hrms-pro/hrms-pro-manual.pdf)) | Setup, then every module for each role |
 | [**Features**](FEATURES.md) | How each part works and the rules it enforces |
 | [**Runbook**](RUNBOOK.md) | Configuration, licences, backups and operations |
 | [**License**](LICENSE) | Proprietary, all rights reserved: no copying, reuse or commercial use without written consent |
@@ -140,4 +140,4 @@ Copyright © 2026 Md Ashraful Islam. All rights reserved.
 
 HRMS Pro is proprietary software, not open source. You may view this repository on GitHub, but you may not copy,
 clone, run, modify, reuse any part of, distribute or build a business on it without the owner's written consent.
-See [LICENSE](LICENSE) for the full terms. To ask for permission, contact [Srabon444](https://github.com/Srabon444).
+See [LICENSE](LICENSE) for the full terms. To ask for permission, contact [ashrafulsh](https://github.com/ashrafulsh).

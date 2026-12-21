@@ -9,7 +9,7 @@ RUN npm run release:prepare && npx svelte-kit sync && npm run build && npm run c
 
 FROM node:24-alpine AS runtime
 LABEL org.opencontainers.image.title="HRMS Pro" \
-      org.opencontainers.image.source="https://github.com/Srabon444/hrms-pro" \
+      org.opencontainers.image.source="https://github.com/ashrafulsh/hrms-pro" \
       org.opencontainers.image.licenses="LicenseRef-HRMS-Pro-Proprietary" \
       org.opencontainers.image.description="Proprietary. Running or reusing this image needs the owner's written consent; see /app/LICENSE."
 WORKDIR /app
