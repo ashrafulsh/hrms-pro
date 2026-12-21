@@ -1,6 +1,6 @@
 # HRMS Pro features
 
-How each part works and the rules it enforces. For setup and operations see [RUNBOOK.md](RUNBOOK.md); for screens per role see the [user manual](https://srabon444.github.io/hrms-pro/manual.html).
+How each part works and the rules it enforces. For setup and operations see [RUNBOOK.md](RUNBOOK.md); for screens per role see the [user manual](https://ashrafulsh.github.io/hrms-pro/manual.html).
 
 
 - **Tenant isolation in the database.** Every tenant table has Postgres row-level security, so a missed filter in code
